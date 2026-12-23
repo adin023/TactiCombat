@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bvc4se0fm8dd0"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bevyb"]
+radius = 4.0
+
+[node name="Unidad" type="CharacterBody2D" unique_id=967811669]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1080428524]
+shape = SubResource("CircleShape2D_bevyb")
